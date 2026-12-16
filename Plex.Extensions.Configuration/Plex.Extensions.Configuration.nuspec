@@ -15,11 +15,13 @@
 		<requireLicenseAcceptance>true</requireLicenseAcceptance>
 		<description>A .NET 8 library that simplifies ASP.NET Core configuration setup. Loads JSON config files, integrates Azure Key Vault or Dapr secret store, expands environment variables in config values, and provides a multi-format configuration value resolver with caching. </description>
 		<readme>README.md</readme>
+		<icon>icon.png</icon>
 		<releaseNotes>$releasenotes$</releaseNotes>
 	</metadata>
 	<files>
 		<file src="..\LICENSE.md" target="LICENSE.md" />
 		<file src="..\README.md" target="README.md" />
+		<file src="..\docs\images\plex-extensions-configuration-icon.png" target="icon.png" />
 		<!-- Include other necessary files -->
 	</files>
 </package>

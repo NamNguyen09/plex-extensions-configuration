@@ -14,15 +14,20 @@
 	<OutputType>Library</OutputType>
 	<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
 	<IsPackable>true</IsPackable>
-	<PackageLicenseFile>LICENSE.md</PackageLicenseFile>
-	<PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
+	<PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+	<PackageRequireLicenseAcceptance>False</PackageRequireLicenseAcceptance>
 	<PackageReadmeFile>README.md</PackageReadmeFile>
+	<PackageIcon>icon.png</PackageIcon>
   </PropertyGroup>
 
   <ItemGroup>
     <None Include="..\README.md">
       <Pack>True</Pack>
       <PackagePath>\</PackagePath>
+    </None>
+    <None Include="..\docs\images\plex-extensions-configuration-icon.png">
+      <Pack>True</Pack>
+      <PackagePath>icon.png</PackagePath>
     </None>
     <None Include="..\LICENSE.md">
       <Pack>True</Pack>

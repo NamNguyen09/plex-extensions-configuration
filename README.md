@@ -1,3 +1,5 @@
+![plex-studio](https://raw.githubusercontent.com/NamNguyen09/plex-assets/master/images/plex-studio-logo.svg)
+
 # Plex.Extensions.Configuration
 
 A .NET 8 library that simplifies ASP.NET Core application configuration setup. Provides a single-call builder extension that loads JSON config files, integrates **Azure Key Vault** or **Dapr secret store**, expands environment variables in config values, and a multi-format configuration value resolver with caching.
@@ -117,4 +119,4 @@ These are expanded at startup using `Environment.ExpandEnvironmentVariables()`. 
 
 ## License
 
-[Plex-Solution Community Source-Available License](LICENSE.md) — free for non-commercial use only.
+Licensed under the [Apache License, Version 2.0](LICENSE.md).
