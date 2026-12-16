@@ -34,10 +34,10 @@ stages:
       - job: BuildAndPush
         displayName: "BuildAndPush:"
         steps:
-          - task: NuGetToolInstaller@0
-            displayName: "Use NuGet 6.x"
+          - task: NuGetToolInstaller@1
+            displayName: "Use NuGet 7.x"
             inputs:
-              versionSpec: 6.x
+              versionSpec: '>=7.6.0'
               
           - task: UseDotNet@2
             displayName: 'Install .NET Core SDK'
